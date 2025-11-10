@@ -1,0 +1,74 @@
+/* === Estilos generales del contenedor === */
+#registerContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #0093e9, #80d0c7);
+    font-family: "Poppins", sans-serif;
+    color: #222;
+  }
+  
+  /* === Caja del formulario === */
+  #registerBox {
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    width: 350px;
+    text-align: center;
+  }
+  
+  /* === Título === */
+  #registerBox h1 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #0077b6;
+  }
+  
+  /* === Inputs === */
+  .inputRegister {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  
+  .inputRegister:focus {
+    border-color: #0077b6;
+  }
+  
+  /* === Botones === */
+  .buttonRegister {
+    width: 100%;
+    padding: 12px;
+    background-color: #0077b6;
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .buttonRegister:hover {
+    background-color: #023e8a;
+  }
+  
+  /* === Enlace de volver al login === */
+  .linkBack {
+    margin-top: 15px;
+    color: #0077b6;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  
+  .linkBack:hover {
+    color: #023e8a;
+  }
+  

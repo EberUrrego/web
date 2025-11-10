@@ -1,0 +1,35 @@
+
+
+.Container{
+
+display: flex;
+height: 300px;
+
+background-color: rgb(9, 99, 99);
+align-items: center;
+flex-direction: column;
+
+}
+#containerBox{
+
+width: 100 px;
+background-color: aliceblue;
+display: flex;
+flex-wrap: wrap;
+
+
+
+
+}
+
+#cardContainer{
+
+    display: flex;
+    width: 200px;
+    height: 250px;
+    background-color: rgb(187, 204, 204);
+    border-radius: 20px;
+    justify-content: center;
+    align-content: center;
+    
+    }

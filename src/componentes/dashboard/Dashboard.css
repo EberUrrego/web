@@ -1,0 +1,112 @@
+body {
+  background-color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Contenedor verde — más bajo */
+#dashboardContainer {
+  background-color: rgb(60, 155, 103);
+  border-radius: 25px;
+  width: 85%;
+  max-width: 480px;      /* ligeramente más angosto */
+  margin: 25px auto;     /* menos separación del borde */
+  padding: 18px 22px;    /* antes 20px 25px */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Encabezado */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 6px;   /* más compacto */
+}
+
+/* Botón cerrar sesión */
+#logoutButton {
+  background-color: #d00000;
+  color: white;
+  border: none;
+  padding: 5px 12px;    /* reducido */
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.8rem;
+  transition: 0.3s;
+}
+
+#logoutButton:hover {
+  background-color: #9b0000;
+}
+
+/* Información del usuario */
+.infoContainer {
+  background-color: white;
+  color: black;
+  width: 88%;
+  border-radius: 16px;
+  padding: 8px;         /* más bajo */
+  margin: 6px 0;        /* más junto */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  font-size: 0.88rem;
+}
+
+/* Menú */
+#menuContainer {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.menuButtons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;             /* más pegado */
+}
+
+.menuButtons button {
+  background-color: aquamarine;
+  color: black;
+  padding: 7px 14px;    /* reducido */
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  font-size: 13.5px;
+  transition: background-color 0.2s;
+}
+
+.menuButtons button:hover {
+  background-color: rgb(0, 255, 170);
+}
+
+/* Transacciones recientes */
+.transaccionesContainer {
+  background-color: white;
+  color: black;
+  width: 88%;
+  border-radius: 16px;
+  padding: 8px;
+  margin-top: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  font-size: 0.86rem;
+  max-height: 150px;    /* aún más bajo */
+  overflow-y: auto;
+}
+
+.transaccionesContainer ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.transaccionesContainer li {
+  margin: 4px 0;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 3px;
+}

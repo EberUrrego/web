@@ -1,0 +1,57 @@
+/* Fondo general blanco */
+body {
+  background-color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Contenedor principal verde */
+#cuentasContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(60, 155, 103); /* verde del login */
+  border-radius: 30px;
+  width: 400px;
+  height: auto;
+  padding: 40px;
+  margin: 60px auto;
+  color: white;
+}
+
+/* Tarjeta interna blanca para datos de cuenta */
+#cuentaCard {
+  width: 90%;
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  margin-top: 20px;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#cuentaCard p {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+/* Botón coherente con el login */
+#volverBtn {
+  width: 80%;
+  height: 40px;
+  border-radius: 20px;
+  background-color: aquamarine;
+  border: none;
+  margin-top: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  color: black;
+}
+
+#volverBtn:hover {
+  background-color: rgb(0, 255, 170);
+}
